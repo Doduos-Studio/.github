@@ -2,7 +2,7 @@
 
 # Doduos Studio
 
-### Plugin ecosystem per server PocketMine-MP
+### PocketMine-MP Plugin Engineering for Minecraft Bedrock Networks
 
 [![Organization](https://img.shields.io/badge/Organization-Doduos--Studio-0A66C2?style=for-the-badge)](https://github.com/Doduos-Studio)
 [![PocketMine-MP](https://img.shields.io/badge/PocketMine--MP-Plugins-222222?style=for-the-badge)](https://github.com/pmmp/PocketMine-MP)
@@ -13,58 +13,41 @@
 
 ---
 
-## Visione
-Doduos Studio sviluppa plugin modulari e maintainable per server Minecraft Bedrock basati su PocketMine-MP, con focus su performance, stabilita e esperienza player.
+## About
+Doduos Studio is an engineering organization focused on building modular, production-ready plugins for PocketMine-MP servers.
+Our goal is to deliver reliable gameplay systems, scalable server logic, and clean developer workflows.
 
-## Cosa trovi nella nostra organizzazione
-- Core plugin per gameplay e logiche principali del network.
-- Utility plugin per strumenti staff, quality-of-life e integrazioni.
-- Codebase separate per ogni plugin, con issue tracking e versionamento indipendente.
+## What We Build
+- Core systems that power game modes and network behavior.
+- Management tools for staff operations and server administration.
+- Utility modules for quality of life, compatibility, and performance.
+- Reusable components shared across multiple plugins.
 
-## Repository principali
+## Engineering Principles
+- Clear module boundaries with one repository per plugin.
+- Stable APIs, explicit permissions, and predictable command design.
+- Documentation-first workflow (`README.md`, setup notes, usage examples).
+- Consistent branching, commit standards, and review practices.
 
-### Cores
-- [BedwarsCore](https://github.com/Doduos-Studio/BedwarsCore)
-- [LobbyCore](https://github.com/Doduos-Studio/LobbyCore)
-- [ModelsCore](https://github.com/Doduos-Studio/ModelsCore)
-- [StaffCore](https://github.com/Doduos-Studio/StaffCore)
-- [DoduosGuild](https://github.com/Doduos-Studio/DoduosGuild)
+## Tech Stack
+- PHP for plugin development.
+- PocketMine-MP APIs and event-driven architecture.
+- YAML-based configuration and permission models.
+- GitHub for source control and release flow.
 
-### Integrations
-- [Customies](https://github.com/Doduos-Studio/Customies)
-- [FakePlayer](https://github.com/Doduos-Studio/FakePlayer)
+## Collaboration
+This organization hosts private production repositories.
+If you collaborate with Doduos Studio, follow the internal contribution flow:
+1. Create a feature branch from `main`.
+2. Implement and test on a staging server.
+3. Open a pull request with clear technical notes.
+4. Include migration steps for config or permission changes.
 
-### Management
-- [Managament-RankSystem](https://github.com/Doduos-Studio/Managament-RankSystem)
-
-### Utilities
-- [BuilderTools](https://github.com/Doduos-Studio/BuilderTools)
-- [DoduosProtector](https://github.com/Doduos-Studio/DoduosProtector)
-- [DummyItemsBlocks](https://github.com/Doduos-Studio/DummyItemsBlocks)
-- [FormAPI](https://github.com/Doduos-Studio/FormAPI)
-- [FriendSystemV3](https://github.com/Doduos-Studio/FriendSystemV3)
-- [JumpPads](https://github.com/Doduos-Studio/JumpPads)
-- [Texter](https://github.com/Doduos-Studio/Texter)
-- [Utils-RankSystem](https://github.com/Doduos-Studio/Utils-RankSystem)
-- [WorldNamesFixer](https://github.com/Doduos-Studio/WorldNamesFixer)
-
-## Standard di progetto
-- Una repository dedicata per plugin.
-- Documentazione minima obbligatoria (`README.md` + `read.md`).
-- Permessi e comandi definiti chiaramente in `plugin.yml`.
-- Branching pulito e commit con messaggi consistenti.
-
-## Contribuire
-1. Forka la repository del plugin che vuoi migliorare.
-2. Crea un branch feature (`feature/nome-funzionalita`).
-3. Apri una Pull Request con descrizione tecnica chiara.
-4. Includi test manuali e note su breaking changes, se presenti.
-
-## Contatti
-Per collaborazioni tecniche o supporto interno, usa le Issues nella repository specifica del plugin.
+## Contact
+For collaboration, support, or partnership requests, contact the Doduos Studio maintainers through official channels.
 
 ---
 
 <div align="center">
-  <sub>Doduos Studio - PocketMine-MP Plugin Engineering</sub>
+  <sub>Doduos Studio - Building reliable PocketMine-MP systems</sub>
 </div>
